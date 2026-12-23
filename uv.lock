@@ -847,7 +847,7 @@ wheels = [
 
 [[package]]
 name = "ymd"
-version = "3.5.6"
+version = "4.0.0"
 source = { editable = "." }
 dependencies = [
     { name = "aiohttp" },
